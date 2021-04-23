@@ -1,3 +1,4 @@
-A Laboratory Information Management System (LIMS) allows you to effectively manage the flow of samples and associated data to improve lab efficiency. A LIMS helps standardize workflows, tests and procedures, while providing accurate controls of the process. Instruments may be integrated into the LIMS to automate collection of test data, ensuring they are properly calibrated and operated by trained staff only.
+## Introduction
+SmartLab is a web application allowing you to effectively manage an analysis laboratory.
 
-Pathology Lab reports system can manage reports of a Pathology lab. By using this you can add multiple labs, can manage these labs. Can manage patient for each lab, Frontend for patients to check their reports. Multiple reports template, which can be added by the user. SMS alert for patients against their reports, you have to insert twilio API key, token and phone number.
+## Main features
